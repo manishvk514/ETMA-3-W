@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everything Media — an AI film studio, built by filmmakers</title>
+    <meta name="description" content="An AI film studio, built by filmmakers. Tools change. Taste doesn't.">
+
+    <meta property="og:title" content="Everything Media">
+    <meta property="og:description" content="An AI film studio, built by filmmakers.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2242%22 fill=%22none%22 stroke=%22%23B8412F%22 stroke-width=%226%22/></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =========== PRELOADER =========== -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-mark">
+                <span class="pl-circle"></span>
+                <span class="pl-name">everything media</span>
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========== FILM GRAIN =========== -->
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- =========== CURSOR =========== -->
+    <div class="cursor-brackets" id="cursor-brackets" aria-hidden="true">
+        <span class="br tl"></span><span class="br tr"></span>
+        <span class="br bl"></span><span class="br br-"></span>
+    </div>
+
+    <!-- =========== SCROLL PROGRESS =========== -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- =========== NAV =========== -->
+    <nav id="nav">
+        <a href="#top" class="nav-logo">
+            <span class="nav-mark"></span>
+            <span class="nav-name">everything media</span>
+        </a>
+        <div class="nav-timecode mono" id="nav-timecode">00:00:00</div>
+        <div class="nav-links">
+            <a href="#work">work</a>
+            <a href="#method">method</a>
+            <a href="#contact" class="nav-cta">start a project <span class="arrow">→</span></a>
+        </div>
+        <button class="nav-mobile-toggle" id="nav-mobile-toggle" aria-label="Open menu">
+            <span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- =========== MOBILE MENU =========== -->
+    <div id="mobile-menu">
+        <button class="menu-close" id="menu-close" aria-label="Close menu">×</button>
+        <a href="#work" class="mobile-link">work</a>
+        <a href="#method" class="mobile-link">method</a>
+        <a href="#contact" class="mobile-link">start a project</a>
+        <div class="mobile-menu-footer mono">hello@everythingmedia.co.in</div>
+    </div>
+
+    <!-- =========== 01 / HERO =========== -->
+    <section id="top" class="section hero">
+        <div class="hero-media">
+            <div class="hero-stills">
+                <div class="hero-still" data-meta="01 · 35mm · f/2.0" style="background-image: url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&q=90&w=2400');"></div>
+                <div class="hero-still" data-meta="02 · 50mm · f/1.8" style="background-image: url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&q=90&w=2400');"></div>
+                <div class="hero-still" data-meta="03 · 85mm · f/2.8" style="background-image: url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=90&w=2400');"></div>
+                <div class="hero-still" data-meta="04 · 24mm · f/2.0" style="background-image: url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&q=90&w=2400');"></div>
+                <div class="hero-still" data-meta="05 · 35mm · f/1.4" style="background-image: url('https://images.unsplash.com/photo-1611348586840-ea9872d33411?auto=format&fit=crop&q=90&w=2400');"></div>
+                <div class="hero-still" data-meta="06 · 50mm · f/2.0" style="background-image: url('https://images.unsplash.com/photo-1574267432644-f410f8ec2d4b?auto=format&fit=crop&q=90&w=2400');"></div>
+            </div>
+            <div class="hero-vignette"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-wordmark">
+                <span class="wm-rule"></span>
+                <h1 class="wordmark">
+                    <span class="wm-line"><span class="wm-inner">EVERYTHING</span></span>
+                    <span class="wm-line"><span class="wm-inner">MEDIA</span></span>
+                </h1>
+                <span class="wm-rule"></span>
+            </div>
+            <p class="hero-sub">
+                <span class="hero-sub-inner"><em>An AI film studio,</em> built by filmmakers.</span>
+            </p>
+        </div>
+
+        <div class="hero-thesis">
+            <span class="thesis-line"></span>
+            <span class="thesis-text mono">tools change. taste doesn't.</span>
+            <span class="thesis-line"></span>
+        </div>
+
+        <div class="hero-footer">
+            <div class="hero-foot-left mono">
+                <span>scn. 01</span>
+                <span class="dim">entry</span>
+            </div>
+            <div class="hero-foot-center mono" id="hero-meta">01 · 35mm · f/2.0</div>
+            <div class="hero-foot-right">
+                <span class="scroll-cue mono">
+                    <span>scroll</span>
+                    <span class="scroll-cue-line"></span>
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== 02 / POSITIONING =========== -->
+    <section id="positioning" class="section positioning">
+        <div class="section-head">
+            <span class="slate mono"><span class="slate-red">scn.</span> 02 <span class="slate-dim">/ position</span></span>
+        </div>
+
+        <div class="positioning-body">
+            <h2 class="positioning-thesis">
+                <span class="pt-line"><span class="pt-inner">Tools change.</span></span>
+                <span class="pt-line"><span class="pt-inner"><em>Taste doesn't.</em></span></span>
+            </h2>
+
+            <p class="positioning-team">
+                A team of <em>directors, artists, and engineers.</em><br>
+                People who care about the frame as much as the deadline.
+            </p>
+        </div>
+    </section>
+
+    <!-- =========== 03 / WORK =========== -->
+    <section id="work" class="section work">
+        <div class="section-head">
+            <span class="slate mono"><span class="slate-red">scn.</span> 03 <span class="slate-dim">/ work</span></span>
+            <h2 class="section-headline">The <em>work.</em></h2>
+        </div>
+
+        <div class="work-grid">
+
+            <a href="#" class="work-tile tile-full" data-cursor="case">
+                <div class="tile-media">
+                    <div class="tile-annotation mono">
+                        <span>01:23:06</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=90&w=2400" alt="JioStar">
+                    <svg class="tile-circle" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M 4 50 Q 4 6, 100 4 Q 196 6, 196 50 Q 196 94, 100 96 Q 4 94, 4 50 Z"
+                              fill="none" stroke="#B8412F" stroke-width="0.6" stroke-linecap="round"
+                              stroke-dasharray="620" stroke-dashoffset="620"/>
+                    </svg>
+                </div>
+                <div class="tile-meta">
+                    <div class="tile-meta-left">
+                        <h3 class="tile-name">JioStar</h3>
+                        <p class="tile-logline"><em>Nine channels. One family.</em></p>
+                    </div>
+                    <div class="tile-meta-right">
+                        <span class="mono dim">2026</span>
+                        <span class="mono tile-view">view case →</span>
+                    </div>
+                </div>
+            </a>
+
+            <div class="work-row-split">
+                <a href="#" class="work-tile tile-half" data-cursor="case">
+                    <div class="tile-media">
+                        <div class="tile-annotation mono"><span>00:47:22</span></div>
+                        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&q=90&w=1600" alt="Hero Vida">
+                        <svg class="tile-circle" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true">
+                            <path d="M 5 50 Q 5 5, 100 3 Q 195 5, 195 50 Q 195 95, 100 97 Q 5 95, 5 50 Z"
+                                  fill="none" stroke="#B8412F" stroke-width="0.7" stroke-linecap="round"
+                                  stroke-dasharray="620" stroke-dashoffset="620"/>
+                        </svg>
+                    </div>
+                    <div class="tile-meta">
+                        <div class="tile-meta-left">
+                            <h3 class="tile-name">Hero Vida</h3>
+                            <p class="tile-logline"><em>Electric. Where a crane can't go.</em></p>
+                        </div>
+                        <div class="tile-meta-right">
+                            <span class="mono dim">2026</span>
+                            <span class="mono tile-view">view case →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#" class="work-tile tile-half" data-cursor="case">
+                    <div class="tile-media">
+                        <div class="tile-annotation mono"><span>00:12:08</span></div>
+                        <img src="https://images.unsplash.com/photo-1611348586840-ea9872d33411?auto=format&fit=crop&q=90&w=1600" alt="Krishna">
+                        <svg class="tile-circle" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true">
+                            <path d="M 4.5 50 Q 4 4, 100 4 Q 196 5, 196 50 Q 196 95, 100 96 Q 4 95, 4.5 50 Z"
+                                  fill="none" stroke="#B8412F" stroke-width="0.7" stroke-linecap="round"
+                                  stroke-dasharray="620" stroke-dashoffset="620"/>
+                        </svg>
+                    </div>
+                    <div class="tile-meta">
+                        <div class="tile-meta-left">
+                            <h3 class="tile-name">Krishna</h3>
+                            <p class="tile-logline"><em>The first frames of something new.</em></p>
+                        </div>
+                        <div class="tile-meta-right">
+                            <span class="mono dim">2026</span>
+                            <span class="mono tile-view">view case →</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="work-row-asymmetric">
+                <a href="#" class="work-tile tile-third" data-cursor="case">
+                    <div class="tile-media">
+                        <div class="tile-annotation mono"><span>animation</span></div>
+                        <img src="https://images.unsplash.com/photo-1574267432644-f410f8ec2d4b?auto=format&fit=crop&q=90&w=1200" alt="Surili Didi">
+                        <svg class="tile-circle" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true">
+                            <path d="M 5 50 Q 5 4, 100 4 Q 195 5, 195 50 Q 195 95, 100 96 Q 5 94, 5 50 Z"
+                                  fill="none" stroke="#B8412F" stroke-width="0.8" stroke-linecap="round"
+                                  stroke-dasharray="620" stroke-dashoffset="620"/>
+                        </svg>
+                    </div>
+                    <div class="tile-meta">
+                        <div class="tile-meta-left">
+                            <h3 class="tile-name">Surili Didi</h3>
+                            <p class="tile-logline"><em>A character, engineered.</em></p>
+                        </div>
+                        <div class="tile-meta-right">
+                            <span class="mono dim">2026</span>
+                            <span class="mono tile-view">view case →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#" class="work-tile tile-twothirds" data-cursor="case">
+                    <div class="tile-media">
+                        <div class="tile-annotation mono"><span>02:04:17</span></div>
+                        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&q=90&w=2000" alt="Untitled">
+                        <svg class="tile-circle" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true">
+                            <path d="M 4 50 Q 4 5, 100 4 Q 196 5, 196 50 Q 196 94, 100 96 Q 4 95, 4 50 Z"
+                                  fill="none" stroke="#B8412F" stroke-width="0.6" stroke-linecap="round"
+                                  stroke-dasharray="620" stroke-dashoffset="620"/>
+                        </svg>
+                    </div>
+                    <div class="tile-meta">
+                        <div class="tile-meta-left">
+                            <h3 class="tile-name">Untitled</h3>
+                            <p class="tile-logline"><em>The kind we make when nobody's asking.</em></p>
+                        </div>
+                        <div class="tile-meta-right">
+                            <span class="mono dim">2026</span>
+                            <span class="mono tile-view">view case →</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+
+        <div class="work-more">
+            <a href="#" class="link-arrow mono">the full reel <span class="arrow">→</span></a>
+        </div>
+    </section>
+
+    <!-- =========== 04 / HOW WE WORK =========== -->
+    <section id="method" class="section method">
+        <div class="section-head">
+            <span class="slate mono"><span class="slate-red">scn.</span> 04 <span class="slate-dim">/ method</span></span>
+            <h2 class="section-headline"><em>How we work.</em></h2>
+        </div>
+
+        <div class="method-steps">
+
+            <article class="method-step">
+                <header class="step-header">
+                    <span class="step-num mono"><span class="slate-red">01</span></span>
+                </header>
+                <div class="step-body">
+                    <h3 class="step-title">We start with the feeling.</h3>
+                    <p class="step-text">Before references, before tools. What should this make someone feel. Everything after serves that answer.</p>
+                </div>
+            </article>
+
+            <article class="method-step">
+                <header class="step-header">
+                    <span class="step-num mono"><span class="slate-red">02</span></span>
+                </header>
+                <div class="step-body">
+                    <h3 class="step-title">We build the world.</h3>
+                    <p class="step-text">Palette, lens, light, texture. The visual universe the work will live in. Decided on paper, before the first frame gets made.</p>
+                </div>
+            </article>
+
+            <article class="method-step">
+                <header class="step-header">
+                    <span class="step-num mono"><span class="slate-red">03</span></span>
+                </header>
+                <div class="step-body">
+                    <h3 class="step-title">We compose every shot.</h3>
+                    <p class="step-text">Every frame is a decision. The same care a cinematographer brings to a set.</p>
+                </div>
+            </article>
+
+            <article class="method-step">
+                <header class="step-header">
+                    <span class="step-num mono"><span class="slate-red">04</span></span>
+                </header>
+                <div class="step-body">
+                    <h3 class="step-title">We direct the motion.</h3>
+                    <p class="step-text">Pace, pause, the weight of a beat. What moves, and what doesn't. Motion is how a picture becomes a feeling.</p>
+                </div>
+            </article>
+
+            <article class="method-step">
+                <header class="step-header">
+                    <span class="step-num mono"><span class="slate-red">05</span></span>
+                </header>
+                <div class="step-body">
+                    <h3 class="step-title">We finish when it's right.</h3>
+                    <p class="step-text">Color, sound, the final cut. Done is when the work stops asking for changes — not when the calendar asks for delivery.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- =========== 05 / CONVICTION =========== -->
+    <section id="conviction" class="section conviction">
+        <div class="conviction-inner">
+            <h2 class="conviction-claim">
+                <span class="conv-line">The best work feels like someone</span>
+                <span class="conv-line"><em>couldn't stop thinking about it.</em></span>
+                <span class="conv-break"></span>
+                <span class="conv-line">Work you'd <em>watch twice.</em></span>
+            </h2>
+            <div class="conviction-rule"></div>
+            <p class="conviction-landing mono">— that's the bar we're working to.</p>
+        </div>
+    </section>
+
+    <!-- =========== 06 / CONTACT =========== -->
+    <section id="contact" class="section contact">
+        <div class="section-head">
+            <span class="slate mono"><span class="slate-red">scn.</span> 05 <span class="slate-dim">/ contact</span></span>
+            <h2 class="section-headline"><em>Let's talk about<br>what you're making.</em></h2>
+            <p class="contact-sub mono">we reply to the briefs we can do justice to.</p>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+                <div class="form-field">
+                    <input type="text" id="f-name" name="name" required autocomplete="name" placeholder=" ">
+                    <label for="f-name">your name</label>
+                    <span class="form-line"></span>
+                </div>
+                <div class="form-field">
+                    <input type="text" id="f-company" name="company" autocomplete="organization" placeholder=" ">
+                    <label for="f-company">company or project</label>
+                    <span class="form-line"></span>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-field">
+                    <input type="email" id="f-email" name="email" required autocomplete="email" placeholder=" ">
+                    <label for="f-email">email</label>
+                    <span class="form-line"></span>
+                </div>
+                <div class="form-field">
+                    <select id="f-type" name="type" required>
+                        <option value="" disabled selected></option>
+                        <option value="brand-film">brand film</option>
+                        <option value="ad">ad</option>
+                        <option value="music-video">music video</option>
+                        <option value="motion">motion</option>
+                        <option value="trailer">trailer</option>
+                        <option value="other">something else</option>
+                    </select>
+                    <label for="f-type">type of work</label>
+                    <span class="form-line"></span>
+                </div>
+            </div>
+
+            <div class="form-row single">
+                <div class="form-field">
+                    <textarea id="f-message" name="message" rows="4" required placeholder=" "></textarea>
+                    <label for="f-message">tell us about it — what you're making, what you've tried, what it should feel like</label>
+                    <span class="form-line"></span>
+                </div>
+            </div>
+
+            <div class="form-submit-row">
+                <button type="submit" class="submit-btn" data-cursor="send">
+                    <span class="submit-text">send</span>
+                    <span class="submit-arrow">→</span>
+                </button>
+                <div class="form-status mono" id="form-status"></div>
+            </div>
+        </form>
+
+        <div class="contact-direct">
+            <span class="mono dim">or write directly</span>
+            <a href="mailto:hello@everythingmedia.co.in" class="direct-email">hello@everythingmedia.co.in</a>
+        </div>
+    </section>
+
+    <!-- =========== FOOTER =========== -->
+    <footer class="footer">
+        <div class="footer-mark">
+            <span class="footer-circle"></span>
+            <span class="footer-name">everything media</span>
+        </div>
+        <div class="footer-rule"></div>
+        <div class="footer-bottom mono">
+            <span class="dim">© 2026</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
